@@ -1,0 +1,8 @@
+﻿"image","issue","status","reason","reviewer"
+"d22_wa05.jpg","Pose S3 không có skeleton","ignored","Chủ thể quay ngược camera. Chỉ thấy phần thân và không xác định được mốc đầu nào nên không đủ scope. Giữ box OMS.","Hùng"
+"d22_wa09.jpg","Pose S5 không có skeleton","ignored","Phần đầu ngoài khung hình. Không xác định được mốc đầu nên không đủ scope. Giữ box OMS.","Hùng"
+"d22_wa16.jpg","Chưa xác minh được cạnh đáy box item S3","open","Đã phóng to nhưng vùng đáy quá tối để kết luận box khít hay lệch. Giữ nguyên tọa độ.","Hùng"
+"d22_wa11.jpg","Bất đồng belt S5","ignored","Huy chọn not_fastened; bản chính giữ unknown do không quan sát đủ vai–hông.","Xuân Anh"
+"d22_wa13.jpg","Bất đồng belt S3","ignored","Huy chọn not_fastened; bản chính giữ unknown do thân trẻ ở vùng tối.","Xuân Anh"
+"d22_wa20.jpg","Bất đồng seat của skeleton","ignored","Bản độc lập ghi S3 nhưng trẻ và box person ở S5. Giữ S5 trong bản chính.","Thư"
+"d22_wa03.jpg","R_SCOPE skeleton thứ hai","open","Có mốc đầu nhưng dưới 6 điểm visible. Cần người phụ trách chốt UNCERTAIN_SCOPE.","Xuân Anh"

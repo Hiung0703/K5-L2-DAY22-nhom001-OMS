@@ -2,19 +2,21 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm
-- Level và ca
-- Mã gói đề
-- URL fork
+- Tên nhóm: nhom001
+- Level và ca: L2, ca sáng
+- Mã gói đề: class-a
+- URL fork: https://github.com/Hiung0703/K5-L2-DAY22-nhom001-OMS
 
 ## Thành viên
 
+Bảng dưới là phân công ban đầu. Đóng góp thực tế được ghi trong [báo cáo nhóm](report/team/group_report.md) và báo cáo từng thành viên.
+
 | STT | Họ tên | MSSV | Vai trò và phần việc |
 |---:|---|---|---|
-| 1 | Hùng | | Trưởng nhóm. Tạo task CVAT, sửa box và thuộc tính OMS trên w11–w20. Xuất XML trước/sau review, chạy checker, tổng hợp báo cáo nhóm và gắn tag nộp bài. |
-| 2 | Thư | | Vẽ OMS trên w01–w05; vẽ pose trên w01, w03, w04, w05. Sau khi hai bên xuất bản độc lập, đối chiếu các ảnh Huy đã gán với bản chính và ảnh gốc, ghi lý do chốt nhãn. |
-| 3 | Xuân Anh | | Vẽ OMS trên w06–w10; vẽ pose trên w08, w09, w13, w20. Sau review, phối hợp với Hùng kiểm ghế của skeleton khớp box, nhất là w13 và w20. |
-| 4 | Huy | | Gán từ ảnh gốc trong task riêng: OMS trên w08, w11, w13, w15, w17; pose trên w08, w13, w20. Bàn giao bản độc lập cho Thư; tổng hợp 8 mục QC và nhật ký review. |
+| 1 | Hồ Xuân Hùng | 2A202603062 | Trưởng nhóm. Tạo task CVAT, sửa box và thuộc tính OMS trên w11–w20. Xuất XML trước/sau review, chạy checker, tổng hợp báo cáo nhóm và gắn tag nộp bài. |
+| 2 | Nguyễn Anh Thư | 2A202603084 | Vẽ OMS trên w01–w05; vẽ pose trên w01, w03, w04, w05. Sau khi hai bên xuất bản độc lập, đối chiếu các ảnh Huy đã gán với bản chính và ảnh gốc, ghi lý do chốt nhãn. |
+| 3 | Nguyễn Xuân Anh | 2A202603117 | Vẽ OMS trên w06–w10; vẽ pose trên w08, w09, w13, w20. Sau review, phối hợp với Hùng kiểm ghế của skeleton khớp box, nhất là w13 và w20. |
+| 4 | Trần Gia Huy | 2A202603049 | Gán từ ảnh gốc trong task riêng: OMS trên w08, w11, w13, w15, w17; pose trên w08, w13, w20. Bàn giao bản độc lập cho Thư; tổng hợp 8 mục QC và nhật ký review. |
 | 5 | | | |
 
 ## Mốc bàn giao (tính từ lúc bắt đầu)
